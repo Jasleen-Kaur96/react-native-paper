@@ -216,10 +216,8 @@ const Snackbar = ({
       toValue: 0,
       duration: 100 * scale,
       useNativeDriver: true,
-    }).start(({ finished }) => {
-      if (finished) {
-        setHidden(true);
-      }
+    }).start(() => {
+      setHidden(true);
     });
   });
 
